@@ -1,9 +1,9 @@
 {
-  "name": "Lejun Li · 个人导航",
+  "name": "Lejun Li · 个人主页",
   "short_name": "Lejun Li",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#ffffff",
+  "background_color": "#101216",
+  "theme_color": "#101216",
   "icons": [{"src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml"}]
 }
